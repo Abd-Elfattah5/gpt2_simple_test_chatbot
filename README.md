@@ -33,9 +33,3 @@ An interactive user interface was developed with **Gradio**, enabling real‑tim
 
 - **Environment**
   - Python environment
-
-```
-
----
-
-Would you like me to create a **combined portfolio-style README** version that includes both this chatbot and your MSight project, with separate sections for each (useful for showcasing multiple projects in one repo)?
